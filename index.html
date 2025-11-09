@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>Roshelsy Salon — Home</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="logo" href="index.html">
+                <span class="logo-mark">R</span>
+                <div class="logo-text">Roshelsy <small>Salon</small></div>
+            </a>
+            <nav class="main-nav">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="services.html">Services</a>
+                <a href="contact.html" class="btn-outline">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <h1>Hey Beauty! Welcome to Roshelsy Salon 💖</h1>
+                <p class="lead">Your trendy, youthful spot for braids, gel, artificial locs, and kids’ hair magic!</p>
+                <p><a href="services.html" class="btn-primary">Check Our Services</a></p>
+            </div>
+        </section>
+
+        <section class="features container">
+            <article class="card">
+                <h3>Braids & Styling</h3>
+                <p>Slay your look with our stylish braids! From box braids to cornrows, we got you covered.</p>
+            </article>
+
+            <article class="card">
+                <h3>Gel & Artificial Locs</h3>
+                <p>Get flawless gel styles or trendy artificial locs for a bold, youthful vibe.</p>
+            </article>
+
+            <article class="card">
+                <h3>Kids’ Salon Services</h3>
+                <p>Fun, gentle haircuts and styling for your little ones in a friendly, safe environment.</p>
+            </article>
+        </section>
+
+        <section class="cta container">
+            <div>
+                <h2>Book Your Appointment Today!</h2>
+                <p>Call or WhatsApp us at <strong>0710594364</strong> — let's make you shine!</p>
+            </div>
+            <div>
+                <a href="contact.html" class="btn-primary">Contact Us</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>&copy; <span id="year"></span> Roshelsy Salon — All rights reserved.</p>
+            <nav class="footer-nav">
+                <a href="#">Privacy</a>
+                <a href="#">Terms</a>
+            </nav>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+
+</html>
